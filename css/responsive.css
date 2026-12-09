@@ -1,0 +1,311 @@
+
+/* =====================================
+   ADRXDEV - RESPONSIVE CSS
+===================================== */
+
+/* TABLET & LAPTOP KECIL */
+
+@media screen and (max-width: 1024px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .hero {
+        padding-left: 5%;
+        padding-right: 5%;
+        gap: 30px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .circle-animation {
+        width: 240px;
+        height: 240px;
+    }
+
+    .circle-inner {
+        width: 190px;
+        height: 190px;
+    }
+
+    .section {
+        padding: 85px 5%;
+    }
+
+}
+
+/* TABLET */
+
+@media screen and (max-width: 850px) {
+
+    /* NAVBAR */
+
+    .menu-button {
+        display: flex;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+
+        display: none;
+        flex-direction: column;
+        align-items: center;
+
+        gap: 25px;
+        padding: 30px 0;
+
+        background: rgba(5, 8, 16, 0.98);
+        backdrop-filter: blur(15px);
+
+        border-bottom: 1px solid #00e5ff30;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    /* HERO */
+
+    .hero {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding-top: 140px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-description {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .hero-image {
+        margin-top: 30px;
+    }
+
+    /* GRID */
+
+    .skills-container,
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* PHONE BESAR */
+
+@media screen and (max-width: 600px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .hero {
+        padding: 125px 6% 70px;
+        gap: 35px;
+    }
+
+    .welcome-text {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons .btn {
+        width: 190px;
+        text-align: center;
+    }
+
+    .social-links {
+        gap: 18px;
+    }
+
+    .circle-animation {
+        width: 210px;
+        height: 210px;
+    }
+
+    .circle-inner {
+        width: 165px;
+        height: 165px;
+        font-size: 23px;
+    }
+
+    /* SECTION */
+
+    .section {
+        padding: 70px 6%;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .section-heading p {
+        font-size: 10px;
+    }
+
+    /* GRID */
+
+    .skills-container,
+    .services-container,
+    .projects-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    /* ABOUT */
+
+    .about-card {
+        padding: 25px;
+    }
+
+    .about-card h3 {
+        font-size: 20px;
+    }
+
+    .about-card p {
+        font-size: 13px;
+    }
+
+    /* PROJECTS */
+
+    .project-card img {
+        height: 190px;
+    }
+
+    .project-info {
+        padding: 20px;
+    }
+
+    /* JOURNEY */
+
+    .journey-item {
+        padding: 20px;
+    }
+
+    /* CONTACT */
+
+    .contact-form input,
+    .contact-form textarea {
+        padding: 13px;
+        font-size: 13px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 25px 6%;
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+}
+
+/* PHONE KECIL */
+
+@media screen and (max-width: 380px) {
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .hero h1 {
+        font-size: 31px;
+    }
+
+    .hero h2 {
+        font-size: 17px;
+    }
+
+    .circle-animation {
+        width: 180px;
+        height: 180px;
+    }
+
+    .circle-inner {
+        width: 140px;
+        height: 140px;
+        font-size: 19px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .social-links {
+        gap: 12px;
+    }
+
+}
+
+/* LAPTOP / DESKTOP BESAR */
+
+@media screen and (min-width: 1400px) {
+
+    .hero,
+    .section {
+        padding-left: 12%;
+        padding-right: 12%;
+    }
+
+    .hero h1 {
+        font-size: 80px;
+    }
+
+    .circle-animation {
+        width: 330px;
+        height: 330px;
+    }
+
+    .circle-inner {
+        width: 260px;
+        height: 260px;
+    }
+
+}
