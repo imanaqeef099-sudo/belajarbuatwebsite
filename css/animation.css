@@ -1,0 +1,393 @@
+/* =====================================
+   ADRXDEV - ANIMATION CSS
+===================================== */
+
+/* GLOBAL */
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    transition-timing-function: ease;
+}
+
+/* FADE IN */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* FADE OUT */
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+/* SLIDE UP */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SLIDE DOWN */
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SLIDE LEFT */
+
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* SLIDE RIGHT */
+
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ZOOM IN */
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* FLOATING */
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+}
+
+/* GLOW */
+
+@keyframes neonGlow {
+    0%, 100% {
+        box-shadow: 0 0 10px #00e5ff30;
+    }
+
+    50% {
+        box-shadow:
+            0 0 20px #00e5ff80,
+            0 0 40px #00e5ff30;
+    }
+}
+
+/* ROTATE */
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* PULSE */
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* LOADING */
+
+@keyframes loading {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(200%);
+    }
+}
+
+/* BACKGROUND ANIMATION */
+
+@keyframes backgroundMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* HERO ANIMATION */
+
+.hero-content {
+    animation: slideUp 1s ease both;
+}
+
+.hero-image {
+    animation: fadeIn 1.5s ease both;
+}
+
+.welcome-text {
+    animation: slideRight 1s ease both;
+}
+
+.hero h1 {
+    animation: slideUp 1.2s ease both;
+}
+
+.hero h2 {
+    animation: slideUp 1.4s ease both;
+}
+
+.hero-description {
+    animation: slideUp 1.6s ease both;
+}
+
+.hero-buttons {
+    animation: slideUp 1.8s ease both;
+}
+
+/* CIRCLE ANIMATION */
+
+.circle-animation {
+    animation:
+        floating 4s ease-in-out infinite,
+        neonGlow 3s ease-in-out infinite;
+}
+
+.circle-inner {
+    animation: pulse 4s ease-in-out infinite;
+}
+
+/* NAVBAR ANIMATION */
+
+.navbar {
+    animation: slideDown 0.8s ease both;
+}
+
+.nav-links a {
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #00e5ff;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* MENU ANIMATION */
+
+.menu-button span {
+    transition: 0.3s ease;
+}
+
+.menu-button:hover span:nth-child(1) {
+    transform: translateX(-3px);
+}
+
+.menu-button:hover span:nth-child(3) {
+    transform: translateX(3px);
+}
+
+/* CARD HOVER */
+
+.skill-card,
+.service-card,
+.project-card {
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+}
+
+.skill-card:hover,
+.service-card:hover,
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 35px #00e5ff20;
+}
+
+/* BUTTON ANIMATION */
+
+.btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: #ffffff30;
+    transform: skewX(-25deg);
+    transition: left 0.5s ease;
+}
+
+.btn:hover::before {
+    left: 120%;
+}
+
+/* GLOW TEXT */
+
+.logo,
+.hero h1 span,
+.section-heading h2 span {
+    text-shadow: 0 0 15px #00e5ff40;
+}
+
+/* SOCIAL HOVER */
+
+.social-links a {
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: translateY(-5px);
+}
+
+/* PROJECT IMAGE */
+
+.project-card img {
+    transition: transform 0.6s ease;
+}
+
+.project-card:hover img {
+    transform: scale(1.06);
+}
+
+/* SCROLL REVEAL
+   JavaScript perlu tambah class .show
+*/
+
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* BACK TO TOP */
+
+#back-to-top {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+#back-to-top:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 20px #00e5ff80;
+}
+
+/* LOADER */
+
+#loader {
+    transition:
+        opacity 0.7s ease,
+        visibility 0.7s ease;
+}
+
+#loader.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
